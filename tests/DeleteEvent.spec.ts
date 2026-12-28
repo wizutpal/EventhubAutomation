@@ -25,5 +25,6 @@ test.only('Delete Created Event', async ({page}) => {
   await loginPage.login(username,password);
   const eventName=  await eventPage.createEvent(data.eventNameForDelete, data.eventDescription, data.city, data.venue, data.imageLink);
   await eventPage.deleteEvent(eventName);
+  await eventPage.homebtn.click();
 
 })

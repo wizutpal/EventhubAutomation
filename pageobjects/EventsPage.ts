@@ -21,6 +21,7 @@ createdEventName:Locator ;
  deleteBtn: Locator;
  deleteMsg: Locator;
  confirmDelete: Locator;
+ homebtn: Locator;
 
     constructor(page: Page){
         this.page=page;
@@ -43,6 +44,7 @@ createdEventName:Locator ;
         this.deleteBtn= page.locator('#delete-event-btn');
         this.deleteMsg=page.locator("p[class*=\'text-sm\']");
         this.confirmDelete=page.locator("#confirm-dialog-yes");
+        this.homebtn=page.locator('#nav-home');
 
     }
 
@@ -57,7 +59,7 @@ async createEvent(eventName: string, eventDesc: string, city:string, venue: stri
  await this.occation.selectOption('Festival');
   await this.city.fill(city);
     await this.venue.fill(venue);
- await this.dateTime.fill('2026-10-27T07:42');
+ await this.dateTime.fill('2027-10-27T07:42');
   await this.price.fill('10');
 await this.seats.fill('1000');
 await this.imageLink.fill(imageLink);
